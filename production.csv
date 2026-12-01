@@ -1,2 +1,3 @@
 Machine Code,Machine Name,Today Prime Nos,Today Defective Nos,Today Scrap Nos,Today Prime Qty,Today Defective Qty,Today Scrap Qty,Month Prime Nos,Month Defective Nos,Month Scrap Nos,Month Prime Qty,Month Defective Qty,Month Scrap Qty
 MACHINE01 (MDS),CTL 6-25 MM (MDS),220.000000,0.000000,1.000000,72.709000,0.000000,0.030000,220.000000,0.000000,1.000000,72.709000,0.000000,0.030000
+MACHINE15 (MDS),Shearing 06-25 MM (MDS),398.000000,0.000000,0.000000,24.280000,0.000000,0.000000,398.000000,0.000000,0.000000,24.280000,0.000000,0.000000
