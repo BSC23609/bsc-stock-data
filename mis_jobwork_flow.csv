@@ -116,8 +116,8 @@ Yr,Mth,Kind,CardName,InQty,OutQty,Lines
 2026,11,Received (Transfer),WHEELS INDIA LIMITED (VENDOR),147.640000,0.000000,6
 2026,12,Dispatched (Delivery),WHEELS INDIA LIMITED (CUSTOMER),5.160000,271.082000,24
 2026,12,Issued to process (GI),Stock Regrouping,0.000000,5.005000,1
-2026,12,Issued to process (GI),WIP - Jobwork,0.000000,362.453000,35
-2026,12,Processed (GR),WIP - Jobwork,362.454000,0.000000,39
+2026,12,Issued to process (GI),WIP - Jobwork,0.000000,386.723000,37
+2026,12,Processed (GR),WIP - Jobwork,386.724000,0.000000,41
 2026,12,Processed (GR),Stock Excess / Shortage,0.903000,0.000000,6
 2026,12,Processed (GR),Stock Regrouping,5.005000,0.000000,1
 2026,12,Received (Transfer),WHEELS INDIA LIMITED (VENDOR),144.065000,0.000000,7
