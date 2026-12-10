@@ -1,4 +1,5 @@
 ﻿"ItemCode","ItemName","Grade","Thickness","Width","WhsCode","WhsName","OnHand","Committed"
+"CR000000000005","AMNS CRCA CR2 COIL/SHEET 1MM X 1250","CR2","1.000000","1250.000000","11","Chennai Warehouse","10.130000","21.820000"
 "CR000000000001","JSW CRCA CR2 COIL/SHEET 1MM X 1250","CR2","1.000000","1250.000000","52","Chennai - Subcontract Warehouse","44.135000","0.000000"
 "CR000000000002","JSW CRCA CR2 COIL/SHEET 1.2MM X 1250","CR2","1.200000","1250.000000","52","Chennai - Subcontract Warehouse","24.485000","0.000000"
 "CR000000000007","AMNS CRCA CR2 COIL/SHEET 1.5MM X 1250","CR2","1.500000","1250.000000","52","Chennai - Subcontract Warehouse","11.735000","0.000000"
